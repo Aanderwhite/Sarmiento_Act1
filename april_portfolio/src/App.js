@@ -57,10 +57,9 @@ function App() {
       </p>
         </div>
           <div className="card">
-      <h3>Student Management System</h3>
+      <h3>HungryNook</h3>
           <p>
-             Academic project focused on managing student information and
-             records efficiently.
+             A local Reastaurant in Bacoor,Cavite
         </p>
         </div>
           </div>
